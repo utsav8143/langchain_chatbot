@@ -25,7 +25,7 @@ add_routes(
 llm = OllamaLLM(model="qwen3:4b")
 
 prompt1 = ChatPromptTemplate.from_template(
-    "Write me an eassay about {topic} around 100 words")
+    "Write me an essay about {topic} around 100 words")
 prompt2 = ChatPromptTemplate.from_template(
     "Write me a poem about {topic} around 100 words")
 
