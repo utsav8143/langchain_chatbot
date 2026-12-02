@@ -1,0 +1,177 @@
+{
+  "name": "zeromq",
+  "version": "4.3.5",
+  "build": "h3a581c9_12",
+  "build_number": 12,
+  "channel": "https://conda.anaconda.org/conda-forge/win-64",
+  "subdir": "win-64",
+  "fn": "zeromq-4.3.5-h3a581c9_12.conda",
+  "md5": "fc0bef11265f13c4acd2ab4a7432d5ab",
+  "url": "https://conda.anaconda.org/conda-forge/win-64/zeromq-4.3.5-h3a581c9_12.conda",
+  "sha256": "77666f68961acb86b985645734dcf7827355cf22a7f9236838e1a6e07bf06124",
+  "depends": [
+    "vc >=14.3,<15",
+    "vc14_runtime >=14.44.35208",
+    "ucrt >=10.0.20348.0",
+    "krb5 >=1.22.2,<1.23.0a0",
+    "libsodium >=1.0.22,<1.0.23.0a0"
+  ],
+  "constrains": [],
+  "license": "MPL-2.0",
+  "timestamp": 1789076564000,
+  "size": 265930,
+  "_requested_specs": [],
+  "package_tarball_full_path": "c:\\Users\\utsav\\miniconda3\\pkgs\\zeromq-4.3.5-h3a581c9_12.conda",
+  "extracted_package_dir": "c:\\Users\\utsav\\miniconda3\\pkgs\\zeromq-4.3.5-h3a581c9_12",
+  "files": [
+    "Library/bin/curve_keygen.exe",
+    "Library/bin/libzmq-mt-4_3_5.dll",
+    "Library/bin/libzmq.dll",
+    "Library/include/zmq.h",
+    "Library/include/zmq_utils.h",
+    "Library/lib/libzmq-mt-4_3_5.lib",
+    "Library/lib/libzmq.lib",
+    "Library/lib/pkgconfig/libzmq.pc",
+    "Library/share/cmake/ZeroMQ/ZeroMQConfig.cmake",
+    "Library/share/cmake/ZeroMQ/ZeroMQConfigVersion.cmake",
+    "Library/share/cmake/ZeroMQ/ZeroMQTargets-release.cmake",
+    "Library/share/cmake/ZeroMQ/ZeroMQTargets.cmake",
+    "Library/share/zmq/AUTHORS.txt",
+    "Library/share/zmq/LICENSE.txt",
+    "Library/share/zmq/NEWS.txt",
+    "etc/conda/test-files/zeromq/0/tests/CMakeLists.txt",
+    "etc/conda/test-files/zeromq/0/tests/test_has.c"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "Library/bin/curve_keygen.exe",
+        "path_type": "hardlink",
+        "sha256": "e03aba8e716c1bfc857691f3baec1bbc01d4c127c08bc79e6a484c62b049bfae",
+        "size_in_bytes": 11776,
+        "sha256_in_prefix": "e03aba8e716c1bfc857691f3baec1bbc01d4c127c08bc79e6a484c62b049bfae"
+      },
+      {
+        "_path": "Library/bin/libzmq-mt-4_3_5.dll",
+        "path_type": "hardlink",
+        "sha256": "0ece53ff1eb9a0a60cfba121a56c5005d7fb101ccce5a339ecad5c5685189069",
+        "size_in_bytes": 475648,
+        "sha256_in_prefix": "0ece53ff1eb9a0a60cfba121a56c5005d7fb101ccce5a339ecad5c5685189069"
+      },
+      {
+        "_path": "Library/bin/libzmq.dll",
+        "path_type": "hardlink",
+        "sha256": "0ece53ff1eb9a0a60cfba121a56c5005d7fb101ccce5a339ecad5c5685189069",
+        "size_in_bytes": 475648,
+        "sha256_in_prefix": "0ece53ff1eb9a0a60cfba121a56c5005d7fb101ccce5a339ecad5c5685189069"
+      },
+      {
+        "_path": "Library/include/zmq.h",
+        "path_type": "hardlink",
+        "sha256": "af28f65648ab8fbf3c000bdf6395776249fc5d98d28c720f4350c61fb2d91b1a",
+        "size_in_bytes": 29850,
+        "sha256_in_prefix": "af28f65648ab8fbf3c000bdf6395776249fc5d98d28c720f4350c61fb2d91b1a"
+      },
+      {
+        "_path": "Library/include/zmq_utils.h",
+        "path_type": "hardlink",
+        "sha256": "7aad0d8b0c40b28cce8c3ce75077ecd6bd8fd1a79a91aaed6a434e8b24a02713",
+        "size_in_bytes": 1021,
+        "sha256_in_prefix": "7aad0d8b0c40b28cce8c3ce75077ecd6bd8fd1a79a91aaed6a434e8b24a02713"
+      },
+      {
+        "_path": "Library/lib/libzmq-mt-4_3_5.lib",
+        "path_type": "hardlink",
+        "sha256": "4ab4882a64449d24c50263cc824fc5f4d121345a8442dbec16d9f93b3e19c666",
+        "size_in_bytes": 15932,
+        "sha256_in_prefix": "4ab4882a64449d24c50263cc824fc5f4d121345a8442dbec16d9f93b3e19c666"
+      },
+      {
+        "_path": "Library/lib/libzmq.lib",
+        "path_type": "hardlink",
+        "sha256": "4ab4882a64449d24c50263cc824fc5f4d121345a8442dbec16d9f93b3e19c666",
+        "size_in_bytes": 15932,
+        "sha256_in_prefix": "4ab4882a64449d24c50263cc824fc5f4d121345a8442dbec16d9f93b3e19c666"
+      },
+      {
+        "_path": "Library/lib/pkgconfig/libzmq.pc",
+        "prefix_placeholder": "D:/bld/bld/rattler-build_zeromq_1789076564/h_env",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "7faa3c9af86ab69e352977586405b2b1edb82c1993b5487e1e5e426988c38ea8",
+        "size_in_bytes": 430,
+        "sha256_in_prefix": "05f3d767d0fb1c4bc420be2d6c26be59e204516ddce9c251faf9460edda63ca6"
+      },
+      {
+        "_path": "Library/share/cmake/ZeroMQ/ZeroMQConfig.cmake",
+        "path_type": "hardlink",
+        "sha256": "fc4312ab2dba7654b66d4f4b4fa4fc4578130fbcd7e036152ad93523e5cc6d34",
+        "size_in_bytes": 1801,
+        "sha256_in_prefix": "fc4312ab2dba7654b66d4f4b4fa4fc4578130fbcd7e036152ad93523e5cc6d34"
+      },
+      {
+        "_path": "Library/share/cmake/ZeroMQ/ZeroMQConfigVersion.cmake",
+        "path_type": "hardlink",
+        "sha256": "91f49c78ec8bf62504bee629a44974c7d1bc5585d35be63e6082052d954be5a3",
+        "size_in_bytes": 1904,
+        "sha256_in_prefix": "91f49c78ec8bf62504bee629a44974c7d1bc5585d35be63e6082052d954be5a3"
+      },
+      {
+        "_path": "Library/share/cmake/ZeroMQ/ZeroMQTargets-release.cmake",
+        "path_type": "hardlink",
+        "sha256": "f1ae2ced73c869464cf29d5bbc2cd12c74efc0bafa5d56ae8a5bfc9e21ff5fb5",
+        "size_in_bytes": 902,
+        "sha256_in_prefix": "f1ae2ced73c869464cf29d5bbc2cd12c74efc0bafa5d56ae8a5bfc9e21ff5fb5"
+      },
+      {
+        "_path": "Library/share/cmake/ZeroMQ/ZeroMQTargets.cmake",
+        "prefix_placeholder": "D:/bld/bld/rattler-build_zeromq_1789076564/h_env",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "84d815b1c6980412b431303b8b7c76b3e41aac75e5a5d21dc962876924591050",
+        "size_in_bytes": 4395,
+        "sha256_in_prefix": "33ecf1a0064838dc3e181d1ea39a2d3f67600024fc8aba31d305189d18a87ad4"
+      },
+      {
+        "_path": "Library/share/zmq/AUTHORS.txt",
+        "path_type": "hardlink",
+        "sha256": "0721fe9b1b0580ddb658a9fead3d94ac942088008e7ba24336feb00a87ab1bf4",
+        "size_in_bytes": 2502,
+        "sha256_in_prefix": "0721fe9b1b0580ddb658a9fead3d94ac942088008e7ba24336feb00a87ab1bf4"
+      },
+      {
+        "_path": "Library/share/zmq/LICENSE.txt",
+        "path_type": "hardlink",
+        "sha256": "2684de17300e0a434686f1ec7f8af6045207a4b457a3fe04b2b9ce655e7c5d50",
+        "size_in_bytes": 17098,
+        "sha256_in_prefix": "2684de17300e0a434686f1ec7f8af6045207a4b457a3fe04b2b9ce655e7c5d50"
+      },
+      {
+        "_path": "Library/share/zmq/NEWS.txt",
+        "path_type": "hardlink",
+        "sha256": "7b5d8931498d4890b60947d4e27b4ce9ed3e0bea2d64308303a7d7c7edd90245",
+        "size_in_bytes": 84304,
+        "sha256_in_prefix": "7b5d8931498d4890b60947d4e27b4ce9ed3e0bea2d64308303a7d7c7edd90245"
+      },
+      {
+        "_path": "etc/conda/test-files/zeromq/0/tests/CMakeLists.txt",
+        "path_type": "hardlink",
+        "sha256": "1d5c926004c8c4809fd002e14684ab9a14c1feb22660173201a5d93603bbbb8a",
+        "size_in_bytes": 784,
+        "sha256_in_prefix": "1d5c926004c8c4809fd002e14684ab9a14c1feb22660173201a5d93603bbbb8a"
+      },
+      {
+        "_path": "etc/conda/test-files/zeromq/0/tests/test_has.c",
+        "path_type": "hardlink",
+        "sha256": "453ce0058cd4d6ed9b6b5c4bbf8cb93afd99b729621e6cdc6d4baa37daeae7fb",
+        "size_in_bytes": 476,
+        "sha256_in_prefix": "453ce0058cd4d6ed9b6b5c4bbf8cb93afd99b729621e6cdc6d4baa37daeae7fb"
+      }
+    ]
+  },
+  "link": {
+    "source": "c:\\Users\\utsav\\miniconda3\\pkgs\\zeromq-4.3.5-h3a581c9_12",
+    "type": 1
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "name": "psutil",
+  "version": "7.2.2",
+  "build": "py310h1637853_2",
+  "build_number": 2,
+  "channel": "https://conda.anaconda.org/conda-forge/win-64",
+  "subdir": "win-64",
+  "fn": "psutil-7.2.2-py310h1637853_2.conda",
+  "md5": "98b5a6016b604a5fbdddd802f160c239",
+  "url": "https://conda.anaconda.org/conda-forge/win-64/psutil-7.2.2-py310h1637853_2.conda",
+  "sha256": "db0fd2a359a06bee44230de4b19abb81dbeac348820861a32b490dfefc8a7b9b",
+  "depends": [
+    "python",
+    "vc >=14.3,<15",
+    "vc14_runtime >=14.44.35208",
+    "ucrt >=10.0.20348.0",
+    "python_abi 3.10.* *_cp310"
+  ],
+  "constrains": [],
+  "license": "BSD-3-Clause",
+  "timestamp": 1788190001000,
+  "size": 196414,
+  "_requested_specs": [],
+  "package_tarball_full_path": "c:\\Users\\utsav\\miniconda3\\pkgs\\psutil-7.2.2-py310h1637853_2.conda",
+  "extracted_package_dir": "c:\\Users\\utsav\\miniconda3\\pkgs\\psutil-7.2.2-py310h1637853_2",
+  "files": [
+    "Lib/site-packages/psutil/__init__.py",
+    "Lib/site-packages/psutil/__pycache__/__init__.cpython-310.pyc",
+    "Lib/site-packages/psutil/__pycache__/_common.cpython-310.pyc",
+    "Lib/site-packages/psutil/__pycache__/_ntuples.cpython-310.pyc",
+    "Lib/site-packages/psutil/__pycache__/_psaix.cpython-310.pyc",
+    "Lib/site-packages/psutil/__pycache__/_psbsd.cpython-310.pyc",
+    "Lib/site-packages/psutil/__pycache__/_pslinux.cpython-310.pyc",
+    "Lib/site-packages/psutil/__pycache__/_psosx.cpython-310.pyc",
+    "Lib/site-packages/psutil/__pycache__/_psposix.cpython-310.pyc",
+    "Lib/site-packages/psutil/__pycache__/_pssunos.cpython-310.pyc",
+    "Lib/site-packages/psutil/__pycache__/_pswindows.cpython-310.pyc",
+    "Lib/site-packages/psutil/_common.py",
+    "Lib/site-packages/psutil/_ntuples.py",
+    "Lib/site-packages/psutil/_psaix.py",
+    "Lib/site-packages/psutil/_psbsd.py",
+    "Lib/site-packages/psutil/_pslinux.py",
+    "Lib/site-packages/psutil/_psosx.py",
+    "Lib/site-packages/psutil/_psposix.py",
+    "Lib/site-packages/psutil/_pssunos.py",
+    "Lib/site-packages/psutil/_psutil_windows.pyd",
+    "Lib/site-packages/psutil/_pswindows.py",
+    "Lib/site-packages/psutil-7.2.2.dist-info/INSTALLER",
+    "Lib/site-packages/psutil-7.2.2.dist-info/METADATA",
+    "Lib/site-packages/psutil-7.2.2.dist-info/RECORD",
+    "Lib/site-packages/psutil-7.2.2.dist-info/REQUESTED",
+    "Lib/site-packages/psutil-7.2.2.dist-info/WHEEL",
+    "Lib/site-packages/psutil-7.2.2.dist-info/direct_url.json",
+    "Lib/site-packages/psutil-7.2.2.dist-info/licenses/LICENSE",
+    "Lib/site-packages/psutil-7.2.2.dist-info/top_level.txt"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "Lib/site-packages/psutil/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "1cb305b79117618658c80bc71910524e53724caa6a0bbd2cc1e30c8af8bb64d9",
+        "size_in_bytes": 89857,
+        "sha256_in_prefix": "1cb305b79117618658c80bc71910524e53724caa6a0bbd2cc1e30c8af8bb64d9"
+      },
+      {
+        "_path": "Lib/site-packages/psutil/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "8452329a8385f6ba95de7fcc1f0a1e3557ccbaa2dfbfcc6bba0f84ad097be126",
+        "size_in_bytes": 66021,
+        "sha256_in_prefix": "8452329a8385f6ba95de7fcc1f0a1e3557ccbaa2dfbfcc6bba0f84ad097be126"
+      },
+      {
+        "_path": "Lib/site-packages/psutil/__pycache__/_common.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "43cec10e3417aa816db945c7f26919160fcc54bd2484575e1a6aed7550f456b2",
+        "size_in_bytes": 21083,
+        "sha256_in_prefix": "43cec10e3417aa816db945c7f26919160fcc54bd2484575e1a6aed7550f456b2"
+      },
+      {
+        "_path": "Lib/site-packages/psutil/__pycache__/_ntuples.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "aa682f1892db702aeaa61863006f6c32d03a8d6d411a349efda410b74cb25997",
+        "size_in_bytes": 3933,
+        "sha256_in_prefix": "aa682f1892db702aeaa61863006f6c32d03a8d6d411a349efda410b74cb25997"
+      },
+      {
+        "_path": "Lib/site-packages/psutil/__pycache__/_psaix.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "1cf6e441e1fcf4d787d8c9b17468fd49a7215c37a5a5afc78f1d0a81a99c9b45",
+        "size_in_bytes": 14609,
+        "sha256_in_prefix": "1cf6e441e1fcf4d787d8c9b17468fd49a7215c37a5a5afc78f1d0a81a99c9b45"
+      },
+      {
+        "_path": "Lib/site-packages/psutil/__pycache__/_psbsd.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "3c2a31b5a0ed9d5b042465a9ad39453d990e8fe57986911dd0895f93fc45f733",
+        "size_in_bytes": 19973,
+        "sha256_in_prefix": "3c2a31b5a0ed9d5b042465a9ad39453d990e8fe57986911dd0895f93fc45f733"
+      },
+      {
+        "_path": "Lib/site-packages/psutil/__pycache__/_pslinux.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "2fc43d536f39cdd5e750c604656b41367b5ff194a5d17c0ffcda4bcb30fca5ad",
+        "size_in_bytes": 52031,
+        "sha256_in_prefix": "2fc43d536f39cdd5e750c604656b41367b5ff194a5d17c0ffcda4bcb30fca5ad"
+      },
+      {
+        "_path": "Lib/site-packages/psutil/__pycache__/_psosx.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "f7823d2469d33311a680bbd20b4e06fc8f49760d8aed15446f42bfc502a2a6ae",
+        "size_in_bytes": 13437,
+        "sha256_in_prefix": "f7823d2469d33311a680bbd20b4e06fc8f49760d8aed15446f42bfc502a2a6ae"
+      },
+      {
+        "_path": "Lib/site-packages/psutil/__pycache__/_psposix.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "d1b207f2360a45b0559429ec77a7775de58cc3a637380a0e9818064fd4bcc34d",
+        "size_in_bytes": 7378,
+        "sha256_in_prefix": "d1b207f2360a45b0559429ec77a7775de58cc3a637380a0e9818064fd4bcc34d"
+      },
+      {
+        "_path": "Lib/site-packages/psutil/__pycache__/_pssunos.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "c6a19d526bc98532e7bf91cb0e7602c8ab0486766a6e2706decd7ef5f972b2c2",
+        "size_in_bytes": 17437,
+        "sha256_in_prefix": "c6a19d526bc98532e7bf91cb0e7602c8ab0486766a6e2706decd7ef5f972b2c2"
+      },
+      {
+        "_path": "Lib/site-packages/psutil/__pycache__/_pswindows.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "095225bb3a6f00449c2e06c86c91de189f4618ed9b6b15a3ab7a78c6ed4a4941",
+        "size_in_bytes": 27817,
+        "sha256_in_prefix": "095225bb3a6f00449c2e06c86c91de189f4618ed9b6b15a3ab7a78c6ed4a4941"
+      },
+      {
+        "_path": "Lib/site-packages/psutil/_common.py",
+        "path_type": "hardlink",
+        "sha256": "1bbce9fd97e6f5439a0d385f28401f527c5a9d978d9d062593d7ef6fe215fc75",
+        "size_in_bytes": 25254,
+        "sha256_in_prefix": "1bbce9fd97e6f5439a0d385f28401f527c5a9d978d9d062593d7ef6fe215fc75"
+      },
+      {
+        "_path": "Lib/site-packages/psutil/_ntuples.py",
+        "path_type": "hardlink",
+        "sha256": "9b8e8b938abae2786a515f686f4d8132218be897eb6b459b9324ed17d88a31c7",
+        "size_in_bytes": 10970,
+        "sha256_in_prefix": "9b8e8b938abae2786a515f686f4d8132218be897eb6b459b9324ed17d88a31c7"
+      },
+      {
+        "_path": "Lib/site-packages/psutil/_psaix.py",
+        "path_type": "hardlink",
+        "sha256": "afe4038d5e1454559f17dac9e6c2c56ad8cf873d43880f6503e8549cc06a18ec",
+        "size_in_bytes": 17616,
+        "sha256_in_prefix": "afe4038d5e1454559f17dac9e6c2c56ad8cf873d43880f6503e8549cc06a18ec"
+      },
+      {
+        "_path": "Lib/site-packages/psutil/_psbsd.py",
+        "path_type": "hardlink",
+        "sha256": "c1a8314a9640649c99197ff261dbeec1f0080175e4a3f6b5cb370a39332deb94",
+        "size_in_bytes": 29263,
+        "sha256_in_prefix": "c1a8314a9640649c99197ff261dbeec1f0080175e4a3f6b5cb370a39332deb94"
+      },
+      {
+        "_path": "Lib/site-packages/psutil/_pslinux.py",
+        "path_type": "hardlink",
+        "sha256": "a8a09bab87848075b691c46112b00692745785a8c9d5a2c87037ae124b469749",
+        "size_in_bytes": 84787,
+        "sha256_in_prefix": "a8a09bab87848075b691c46112b00692745785a8c9d5a2c87037ae124b469749"
+      },
+      {
+        "_path": "Lib/site-packages/psutil/_psosx.py",
+        "path_type": "hardlink",
+        "sha256": "89f0ea0e9c1fe38f224b612792bf31d07c8880d79281806e5379c00514f6b3f2",
+        "size_in_bytes": 15913,
+        "sha256_in_prefix": "89f0ea0e9c1fe38f224b612792bf31d07c8880d79281806e5379c00514f6b3f2"
+      },
+      {
+        "_path": "Lib/site-packages/psutil/_psposix.py",
+        "path_type": "hardlink",
+        "sha256": "288887b58f5939e3b00e021f6e7b490c2f7f4852804a359918ab7d9c6fb39839",
+        "size_in_bytes": 11575,
+        "sha256_in_prefix": "288887b58f5939e3b00e021f6e7b490c2f7f4852804a359918ab7d9c6fb39839"
+      },
+      {
+        "_path": "Lib/site-packages/psutil/_pssunos.py",
+        "path_type": "hardlink",
+        "sha256": "cc348442008a54cb6054299b2ecae0d9a123c07bb4ba1f8e14b319487f83cee5",
+        "size_in_bytes": 23934,
+        "sha256_in_prefix": "cc348442008a54cb6054299b2ecae0d9a123c07bb4ba1f8e14b319487f83cee5"
+      },
+      {
+        "_path": "Lib/site-packages/psutil/_psutil_windows.pyd",
+        "path_type": "hardlink",
+        "sha256": "27e8da147a04bd52b44afa04b007d11954470288317fb6ac8a8cca643831af70",
+        "size_in_bytes": 70656,
+        "sha256_in_prefix": "27e8da147a04bd52b44afa04b007d11954470288317fb6ac8a8cca643831af70"
+      },
+      {
+        "_path": "Lib/site-packages/psutil/_pswindows.py",
+        "path_type": "hardlink",
+        "sha256": "580ad391de734c113682200ee9f4245e34737f5e26af0a73a4e8c9b4458de220",
+        "size_in_bytes": 35370,
+        "sha256_in_prefix": "580ad391de734c113682200ee9f4245e34737f5e26af0a73a4e8c9b4458de220"
+      },
+      {
+        "_path": "Lib/site-packages/psutil-7.2.2.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "Lib/site-packages/psutil-7.2.2.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "eec3ff501da1fc32231bf81399f0a480c0b229a0580ee5298cdbb35ab6552103",
+        "size_in_bytes": 22973,
+        "sha256_in_prefix": "eec3ff501da1fc32231bf81399f0a480c0b229a0580ee5298cdbb35ab6552103"
+      },
+      {
+        "_path": "Lib/site-packages/psutil-7.2.2.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "7c7e20b9626de286a1f446331ea3aba882801bed7b58b83f9f00a5ae4deb2343",
+        "size_in_bytes": 1978,
+        "sha256_in_prefix": "7c7e20b9626de286a1f446331ea3aba882801bed7b58b83f9f00a5ae4deb2343"
+      },
+      {
+        "_path": "Lib/site-packages/psutil-7.2.2.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/psutil-7.2.2.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "179ba4b2786009f83ef15c855e2f0e75c4df424873e5cdaa2a436f57aca5a26b",
+        "size_in_bytes": 99,
+        "sha256_in_prefix": "179ba4b2786009f83ef15c855e2f0e75c4df424873e5cdaa2a436f57aca5a26b"
+      },
+      {
+        "_path": "Lib/site-packages/psutil-7.2.2.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "3b5d128ffaa3f127dae8d298c77f9fa0132455d76b61501705b54724a522189b",
+        "size_in_bytes": 82,
+        "sha256_in_prefix": "3b5d128ffaa3f127dae8d298c77f9fa0132455d76b61501705b54724a522189b"
+      },
+      {
+        "_path": "Lib/site-packages/psutil-7.2.2.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "b89c063b3786e28e0c0a38f1931db61fed35e69dd2a2966fbecffee0f46c8d10",
+        "size_in_bytes": 1548,
+        "sha256_in_prefix": "b89c063b3786e28e0c0a38f1931db61fed35e69dd2a2966fbecffee0f46c8d10"
+      },
+      {
+        "_path": "Lib/site-packages/psutil-7.2.2.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "8023619f9ef0ce4b038d20084a680c2746a25f342e964d062616f6f81032620c",
+        "size_in_bytes": 7,
+        "sha256_in_prefix": "8023619f9ef0ce4b038d20084a680c2746a25f342e964d062616f6f81032620c"
+      }
+    ]
+  },
+  "link": {
+    "source": "c:\\Users\\utsav\\miniconda3\\pkgs\\psutil-7.2.2-py310h1637853_2",
+    "type": 1
+  }
+}
