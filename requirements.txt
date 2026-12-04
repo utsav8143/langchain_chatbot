@@ -10,3 +10,5 @@ sse_starlette
 beautifulsoup4
 pypdf
 chromadb
+wikipedia
+arxiv
