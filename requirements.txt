@@ -12,3 +12,5 @@ pypdf
 chromadb
 wikipedia
 arxiv
+langchainhub
+langchain-groq
